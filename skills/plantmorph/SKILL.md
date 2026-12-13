@@ -1,0 +1,72 @@
+---
+name: plantmorph
+description: Find real plant species modelled in 3D at their real size and put their free GLB in a landscape project (planting plan, bed, border, hedge, garden, courtyard) for SketchUp, Twinmotion, Enscape, Blender, Unreal, three.js or the web. Use when the user needs plants, trees, shrubs, perennials or grasses in 3D, a planting scheme, "a model of a Japanese maple", "add three hydrangeas to the south bed" or plants for a landscape render.
+---
+
+# PlantMorph: real plant species in 3D, at real scale
+
+PlantMorph (https://plantmorph.com) is a library of real plant species for landscape
+design, each modelled in 3D from its own botanical sheet (habit, leaves, flowers, fruit,
+seasons) at its real size, with its botanical name. The Éco model of every species is
+free: a GLB with a fixed URL, no account, under CC BY 4.0. Other seasons, ages, habits,
+the 2D plan and the Standard and Détail qualities are PlantMorph Pro.
+
+## How to reach it (pick the first that works)
+
+1. **MCP tools** (`search_species`, `get_species`, `get_model`, `list_packs`,
+   `get_pack`, `report_need`): if the `plantmorph` MCP server is connected, use it.
+   Public, no key: `https://plantmorph.com/mcp`.
+2. **CLI**: `npx plantmorph search <words>`, then `npx plantmorph add <id>` (puts the
+   GLB in `public/models`, or `models`). `--json` for structured output. Nothing to
+   install, never prompts. Exit codes: 0 done, 1 failed or not found, 2 several
+   matches, 3 needs Pro.
+3. **Plain files**, CORS-open: `https://plantmorph.com/catalog.json` (every species,
+   with `model_url`), then the GLB at `https://plantmorph.com/modeles/<id-with-hyphens>-eco.glb`.
+
+For a whole planting scheme, read `https://plantmorph.com/prompt.txt` once: the rules
+and every species on one line each (size, flowering, status, GLB).
+
+## Rules that decide whether the result is right
+
+- **Never rescale a plant to make it fit.** Models are in metres, y up, origin at the
+  collar (base of the plant), resting on y = 0. A smaller plant is another growth
+  stage (Pro), not a scaled copy. `size_m` is measured on the free model.
+- **Never substitute a species.** If the one the user named is missing, say so and
+  offer `report_need` (or the issue link in the catalogue). A "similar" plant is
+  worse than an honest no. Never build a GLB URL for an id that is not in the catalogue.
+- **Space for the mature width**, not the planting size; layer by strata: trees,
+  shrubs, perennials, grasses, groundcovers. Repeat a species in groups (3, 5, 7)
+  rather than scattering single plants.
+- **Do not claim a plant suits a site.** Exposure, soil and hardiness are not recorded
+  yet: tell the user to check them.
+- **Say the botanical status when it matters.** "knowledge" means made from model
+  knowledge, not botanically validated; "partial" means partly researched.
+- **Pass the credit on.** The free GLB is CC BY 4.0: keep its `credit` line with the
+  file or in the project notes ("<Species> by PlantMorph (<page>), CC BY 4.0").
+
+## Using a model
+
+- **SketchUp:** File > Import, pick the `.glb` (SketchUp reads GLB natively). It comes
+  in at real size; place it, do not scale it.
+- **Blender / Twinmotion / Enscape / Unreal / Unity / Godot:** import the GLB as is.
+- **three.js:**
+
+```js
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+new GLTFLoader().load('https://plantmorph.com/modeles/acer-palmatum-eco.glb', (gltf) => {
+  gltf.scene.position.set(x, 0, z); // metres, on the ground, never scaled
+  scene.add(gltf.scene);
+});
+```
+
+To show a plant rather than paste code, give the user its page
+(`https://plantmorph.com/plantes/<id-with-hyphens>`): a 3D view, its sheet and the
+download link. The studio (`https://plantmorph.com/studio?species=<id>`) shows every
+season, age and habit on screen for free.
+
+## Licence in one line
+
+Free Éco GLB: CC BY 4.0 (or the PlantMorph licence, no credit needed but no
+redistribution). Use it in any project, commercial included. Under the PlantMorph
+licence the one extra ban is building or training a commercial 3D model generator.
+Full terms: https://plantmorph.com/conditions-beta

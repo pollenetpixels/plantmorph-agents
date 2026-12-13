@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "plantmorph": { "type": "http", "url": "https://plantmorph.com/mcp" }
+  }
+}

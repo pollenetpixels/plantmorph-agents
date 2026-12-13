@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.pollenetpixels/plantmorph",
+  "title": "PlantMorph",
+  "description": "Real plant species in 3D at real scale for landscape design: search and get the free GLB.",
+  "version": "0.1.0",
+  "websiteUrl": "https://plantmorph.com",
+  "repository": { "url": "https://github.com/pollenetpixels/plantmorph-agents", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://plantmorph.com/mcp" }]
+}

@@ -3,7 +3,8 @@
 Real plant species in 3D at their real size, for landscape design. Connect
 [PlantMorph](https://plantmorph.com) to your assistant and ask it for plants by name:
 *"add three Hydrangea paniculata 'Limelight' to the south bed"*. It finds the species,
-gives you the free GLB at real scale and never swaps in a look-alike.
+gives you the free GLB at real scale and never swaps in a look-alike. It can turn a
+selection into one link to show your client.
 
 - **MCP server**: `https://plantmorph.com/mcp` (Streamable HTTP, public, no key, no account)
 - **Skill**: [`skills/plantmorph/SKILL.md`](skills/plantmorph/SKILL.md), how to place plants (scale, spacing, strata, botanical status)
@@ -12,21 +13,41 @@ gives you the free GLB at real scale and never swaps in a look-alike.
 
 ## Install
 
+The [install page](https://plantmorph.com/assistants-ia)
+([English](https://plantmorph.com/en/assistants-ia)) is the reference for the commands,
+and has one-click buttons for Claude, Cursor and VS Code.
+
 | Assistant | How |
 | --- | --- |
 | **Claude Code** (MCP + skill) | `/plugin marketplace add pollenetpixels/plantmorph-agents` then `/plugin install plantmorph@pollenetpixels` |
 | Claude Code (MCP only) | `claude mcp add --transport http plantmorph https://plantmorph.com/mcp` |
-| **Claude.ai / Claude Desktop** | Settings › Connectors › Add custom connector › URL `https://plantmorph.com/mcp` |
-| **ChatGPT** | Settings › Apps & Connectors › Advanced › Developer mode, then Create › URL `https://plantmorph.com/mcp`, no authentication |
+| **Claude.ai / Claude Desktop** | [Connectors](https://claude.ai/customize/connectors) › Add › Add custom connector › URL `https://plantmorph.com/mcp` |
+| **ChatGPT** (web; Business, Enterprise, Edu) | Plugins › + › Add custom MCP server, see [below](#chatgpt) |
 | **Codex CLI** | `codex mcp add plantmorph --url https://plantmorph.com/mcp` |
 | **Gemini CLI** | `gemini mcp add --transport http plantmorph https://plantmorph.com/mcp` |
 | **Cursor** | `.cursor/mcp.json`: `{ "mcpServers": { "plantmorph": { "url": "https://plantmorph.com/mcp" } } }` |
 | **VS Code** (Copilot) | `.vscode/mcp.json`: `{ "servers": { "plantmorph": { "type": "http", "url": "https://plantmorph.com/mcp" } } }` |
 | Any agent with skills | `npx skills add pollenetpixels/plantmorph-agents` |
-| No tools at all | Paste `https://plantmorph.com/prompt.txt` into the conversation |
+| No tools at all | Paste `https://plantmorph.com/prompt.txt` into the conversation (no palette that way) |
 
 Menu names move from one release to the next: if a step does not match, look for
-"connectors", "MCP servers" or "tools" in the assistant's settings.
+"connectors", "plugins", "MCP servers" or "tools" in the assistant's settings.
+
+### ChatGPT
+
+1. On ChatGPT web, open [Plugins](https://chatgpt.com/plugins), select **+**, then
+   **Add custom MCP server**.
+2. Name it `PlantMorph` and, under Connection, enter the server URL
+   `https://plantmorph.com/mcp`.
+3. Choose **No authentication**, read the risk warning, tick **I understand and want to
+   continue**, then **Create as a plugin**.
+4. Install the plugin, then in a new conversation type **@** and select it. The choice
+   applies to that message only: select it again when a later message needs PlantMorph.
+
+[OpenAI's help](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt)
+offers custom MCP servers on the web only, to Business, Enterprise and Edu workspaces;
+Developer mode is no longer needed first. In a Business workspace only admins and owners
+can create the plugin; Enterprise and Edu admins can also let chosen members do it.
 
 ## Tools
 
@@ -35,10 +56,16 @@ Menu names move from one release to the next: if a step does not match, look for
 | `search_species` | Find species by botanical or French name, family or synonym; filter by type, flowering month, max height or width, pack |
 | `get_species` | The full sheet: sizes, flowering, botanical status, page, studio link, licence |
 | `get_model` | The fixed URL of the free Éco GLB, with its real size, frame and credit line |
+| `create_palette` | One link to a selection: a card per plant, a client presentation to print, the bed designer preloaded, the free Éco GLBs as one ZIP |
 | `list_packs`, `get_pack` | Selections by type of project (town garden, four-season border, country hedge…) |
 | `report_need` | A prefilled link to ask for a missing species or variant (sends nothing itself) |
 
-All tools only read the public catalogue. Nothing is stored about you.
+`create_palette` takes `species_ids` (1 to 100 ids from `search_species`) and an
+optional `name` (80 characters) and `note` (300). An id that is not in the catalogue is
+returned in `rejected`, never replaced by another plant.
+
+All tools only read the public catalogue. Nothing is stored about you. A palette lives
+in its link, title and note included: anyone who has the link can read them.
 
 ## What to expect
 

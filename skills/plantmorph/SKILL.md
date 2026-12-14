@@ -1,6 +1,6 @@
 ---
 name: plantmorph
-description: Find real plant species modelled in 3D at their real size and put their free GLB in a landscape project (planting plan, bed, border, hedge, garden, courtyard) for SketchUp, Twinmotion, Enscape, Blender, Unreal, three.js or the web. Use when the user needs plants, trees, shrubs, perennials or grasses in 3D, a planting scheme, "a model of a Japanese maple", "add three hydrangeas to the south bed" or plants for a landscape render.
+description: Find real plant species modelled in 3D at their real size and put their free GLB in a landscape project (planting plan, bed, border, hedge, garden, courtyard) for SketchUp, Twinmotion, Enscape, Blender, Unreal, three.js or the web. Use when the user needs plants, trees, shrubs, perennials or grasses in 3D, a planting scheme, "a model of a Japanese maple", "add three hydrangeas to the south bed", a plant list or palette to show a client, or plants for a landscape render.
 ---
 
 # PlantMorph: real plant species in 3D, at real scale
@@ -13,9 +13,10 @@ the 2D plan and the Standard and Détail qualities are PlantMorph Pro.
 
 ## How to reach it (pick the first that works)
 
-1. **MCP tools** (`search_species`, `get_species`, `get_model`, `list_packs`,
-   `get_pack`, `report_need`): if the `plantmorph` MCP server is connected, use it.
-   Public, no key: `https://plantmorph.com/mcp`.
+1. **MCP tools** (`search_species`, `get_species`, `get_model`, `create_palette`,
+   `list_packs`, `get_pack`, `report_need`): if the `plantmorph` MCP server is connected,
+   use it. Public, no key: `https://plantmorph.com/mcp`. To connect it, the reference
+   is https://plantmorph.com/assistants-ia.
 2. **CLI**: `npx plantmorph search <words>`, then `npx plantmorph add <id>` (puts the
    GLB in `public/models`, or `models`). `--json` for structured output. Nothing to
    install, never prompts. Exit codes: 0 done, 1 failed or not found, 2 several
@@ -25,6 +26,27 @@ the 2D plan and the Standard and Détail qualities are PlantMorph Pro.
 
 For a whole planting scheme, read `https://plantmorph.com/prompt.txt` once: the rules
 and every species on one line each (size, flowering, status, GLB).
+
+## Show a selection: `create_palette`
+
+With the MCP tools, the usual flow is `search_species` → `get_species` → `get_model`.
+Once you have proposed a selection of plants, call `create_palette` and give the user
+the link it returns. The page shows one card per plant, prints as a client presentation,
+opens in the bed designer with the plants loaded and downloads the free Éco GLBs as one
+ZIP.
+
+- `species_ids` (required, 1 to 100): ids from `search_species`, hyphens or underscores.
+- `name` (optional, 80 characters max): the title, e.g. "South bed".
+- `note` (optional, 300 characters max): a short line under the title, e.g. the brief.
+
+Check `rejected` in the answer: those ids are not in the catalogue and were left out.
+Tell the user, and do not put another species in their place.
+
+Nothing is stored: the list, title and note travel in the link, so anyone who has it can
+read them. Keep personal details out, and never write in them that a plant suits the
+site.
+
+The CLI and the plain files have no palette tool: give the list with each plant's page.
 
 ## Rules that decide whether the result is right
 

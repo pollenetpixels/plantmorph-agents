@@ -74,8 +74,8 @@ in its link, title and note included: anyone who has the link can read them.
   Unreal, Unity, Godot and three.js read it too.
 - The free model is the **Éco** quality at the stage and season of the species' sheet.
   Other seasons, ages, habits, the 2D plan and the Standard and Détail qualities are
-  [PlantMorph Pro](https://plantmorph.com/offres); the [studio](https://plantmorph.com/studio)
-  shows them all on screen for free.
+  [PlantMorph Pro](https://plantmorph.com/offres) (coming soon, not on sale yet); the
+  [studio](https://plantmorph.com/studio) shows them all on screen for free.
 - Exposure, soil and hardiness are **not recorded yet**. Some models are made from model
   knowledge and are **not botanically validated**; every answer says so.
 

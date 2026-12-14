@@ -9,7 +9,8 @@ PlantMorph (https://plantmorph.com) is a library of real plant species for lands
 design, each modelled in 3D from its own botanical sheet (habit, leaves, flowers, fruit,
 seasons) at its real size, with its botanical name. The Éco model of every species is
 free: a GLB with a fixed URL, no account, under CC BY 4.0. Other seasons, ages, habits,
-the 2D plan and the Standard and Détail qualities are PlantMorph Pro.
+the 2D plan and the Standard and Détail qualities are PlantMorph Pro (coming soon, not on sale
+yet).
 
 ## How to reach it (pick the first that works)
 
@@ -20,7 +21,7 @@ the 2D plan and the Standard and Détail qualities are PlantMorph Pro.
 2. **CLI**: `npx plantmorph search <words>`, then `npx plantmorph add <id>` (puts the
    GLB in `public/models`, or `models`). `--json` for structured output. Nothing to
    install, never prompts. Exit codes: 0 done, 1 failed or not found, 2 several
-   matches, 3 needs Pro.
+   matches, 3 needs Pro (coming soon, not on sale yet).
 3. **Plain files**, CORS-open: `https://plantmorph.com/catalog.json` (every species,
    with `model_url`), then the GLB at `https://plantmorph.com/modeles/<id-with-hyphens>-eco.glb`.
 
@@ -52,7 +53,8 @@ The CLI and the plain files have no palette tool: give the list with each plant'
 
 - **Never rescale a plant to make it fit.** Models are in metres, y up, origin at the
   collar (base of the plant), resting on y = 0. A smaller plant is another growth
-  stage (Pro), not a scaled copy. `size_m` is measured on the free model.
+  stage (Pro, coming soon, not on sale yet), not a scaled copy. `size_m` is measured on
+  the free model.
 - **Never substitute a species.** If the one the user named is missing, say so and
   offer `report_need` (or the issue link in the catalogue). A "similar" plant is
   worse than an honest no. Never build a GLB URL for an id that is not in the catalogue.

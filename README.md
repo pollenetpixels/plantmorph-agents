@@ -1,15 +1,25 @@
 # PlantMorph for AI agents
 
-Real plant species in 3D at their real size, for landscape design. Connect
+More than 500 real plant species in 3D at their real size, for landscape design. Connect
 [PlantMorph](https://plantmorph.com) to your assistant and ask it for plants by name:
-*"add three Hydrangea paniculata 'Limelight' to the south bed"*. It finds the species,
-gives you the free GLB at real scale and never swaps in a look-alike. It can turn a
-selection into one link to show your client.
+*"add three Hydrangea paniculata to the south bed"*. It finds the species,
+gives you the free GLB at real scale (SketchUp, Blender, Twinmotion, three.js) and never
+swaps in a look-alike. It can turn a selection into one link to show your client, or
+compose a whole garden you open and edit in PlantMorph.
 
 - **MCP server**: `https://plantmorph.com/mcp` (Streamable HTTP, public, no key, no account)
 - **Skill**: [`skills/plantmorph/SKILL.md`](skills/plantmorph/SKILL.md), how to place plants (scale, spacing, strata, botanical status)
 - **CLI**: [`npx plantmorph`](https://github.com/pollenetpixels/plantmorph-cli)
 - **Catalogue**: [pollenetpixels/plantmorph-catalog](https://github.com/pollenetpixels/plantmorph-catalog), [catalog.json](https://plantmorph.com/catalog.json), [prompt.txt](https://plantmorph.com/prompt.txt)
+
+## Try asking
+
+- *"Find shrubs under 1.5 m that flower in June, and give me the GLB files for SketchUp."*
+- *"Make a palette of ten perennials and grasses for a border, with one link for my client."*
+- *"Compose a 10 × 6 m garden with a terrace, a lawn and a curved mixed border."*
+
+Search uses botanical and French names (*Lavandula*, « lavande »). English common names
+are not indexed yet: the assistant should look up the botanical name first.
 
 ## Install
 
@@ -58,14 +68,22 @@ can create the plugin; Enterprise and Edu admins can also let chosen members do 
 | `get_model` | The fixed URL of the free Éco GLB, with its real size, frame and credit line |
 | `create_palette` | One link to a selection: a card per plant, a client presentation to print, the bed designer preloaded, the free Éco GLBs as one ZIP |
 | `list_packs`, `get_pack` | Selections by type of project (town garden, four-season border, country hedge…) |
+| `get_project_schema` | How to describe a garden: frame, operations, examples, composition rules |
+| `planting_styles` | Ways of planting a bed and ready compositions by situation (sun, dry, part shade, shade, wet) |
+| `decor_catalogue` | Houses, garden objects and path surfaces that can be placed in a project |
+| `compose_project` | Composes a garden (beds, hedges, trees, lawns, paths, terraces, ponds, houses, fences) and returns a link to the editable project |
+| `update_project` | Reopens a project link, applies changes and returns a new link |
 | `report_need` | A prefilled link to ask for a missing species or variant (sends nothing itself) |
 
 `create_palette` takes `species_ids` (1 to 100 ids from `search_species`) and an
 optional `name` (80 characters) and `note` (300). An id that is not in the catalogue is
 returned in `rejected`, never replaced by another plant.
 
-All tools only read the public catalogue. Nothing is stored about you. A palette lives
-in its link, title and note included: anyone who has the link can read them.
+The project tools (`compose_project`, `update_project`) belong to PlantMorph Pro and are
+open to everyone during the public beta.
+
+No tool needs an account or changes anything on your side. A palette or a project lives in
+its link, name and note included: anyone who has the link can read them.
 
 ## What to expect
 
@@ -76,7 +94,8 @@ in its link, title and note included: anyone who has the link can read them.
   Other seasons, ages, habits, the 2D plan and the Standard and Détail qualities are
   [PlantMorph Pro](https://plantmorph.com/offres) (coming soon, not on sale yet); the
   [studio](https://plantmorph.com/studio) shows them all on screen for free.
-- Exposure, soil and hardiness are **not recorded yet**. Some models are made from model
+- Hardiness is **not recorded**. Exposure and soil are given for part of the species only: the
+  wild habitat in Europe, i.e. what the species tolerates, not a garden requirement. Some models are made from model
   knowledge and are **not botanically validated**; every answer says so.
 
 ## Licence

@@ -1,6 +1,6 @@
 {
   "name": "plantmorph",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Real plant species in 3D at their real size for landscape design: search the catalogue and put the free GLB of a tree, shrub, perennial or grass in your project (SketchUp, Twinmotion, Blender, three.js).",
   "author": { "name": "Pollen & Pixels", "url": "https://pollenetpixels.com" },
   "homepage": "https://plantmorph.com",

@@ -1,10 +1,11 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.pollenetpixels/plantmorph",
   "title": "PlantMorph",
-  "description": "Real plant species in 3D at real scale for landscape design: search and get the free GLB.",
-  "version": "0.1.0",
+  "description": "Real plant species in 3D at real scale for landscape design: free GLB models and planting plans.",
+  "version": "0.3.0",
   "websiteUrl": "https://plantmorph.com",
+  "icons": [{ "src": "https://plantmorph.com/brand/plantmorph-mark.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }],
   "repository": { "url": "https://github.com/pollenetpixels/plantmorph-agents", "source": "github" },
   "remotes": [{ "type": "streamable-http", "url": "https://plantmorph.com/mcp" }]
 }

@@ -15,7 +15,8 @@ yet).
 ## How to reach it (pick the first that works)
 
 1. **MCP tools** (`search_species`, `get_species`, `get_model`, `create_palette`,
-   `list_packs`, `get_pack`, `report_need`): if the `plantmorph` MCP server is connected,
+   `list_packs`, `get_pack`, `get_project_schema`, `planting_styles`, `decor_catalogue`,
+   `compose_project`, `update_project`, `report_need`): if the `plantmorph` MCP server is connected,
    use it. Public, no key: `https://plantmorph.com/mcp`. To connect it, the reference
    is https://plantmorph.com/assistants-ia.
 2. **CLI**: `npx plantmorph search <words>`, then `npx plantmorph add <id>` (puts the
@@ -27,6 +28,17 @@ yet).
 
 For a whole planting scheme, read `https://plantmorph.com/prompt.txt` once: the rules
 and every species on one line each (size, flowering, status, GLB).
+
+Search by botanical or French name. English common names are not indexed: turn
+"lavender" into *Lavandula* before you conclude that a species is missing.
+
+## Compose a garden: `compose_project`
+
+For a garden, a bed or a planting plan, use the PlantMorph engine rather than assembling
+GLB files yourself: `get_project_schema` → `planting_styles` and `decor_catalogue` →
+`search_species` → `compose_project`, then give the user the link: it opens the editable
+project. `update_project` changes it. These tools belong to PlantMorph Pro and are open to
+everyone during the public beta.
 
 ## Show a selection: `create_palette`
 
@@ -61,8 +73,9 @@ The CLI and the plain files have no palette tool: give the list with each plant'
 - **Space for the mature width**, not the planting size; layer by strata: trees,
   shrubs, perennials, grasses, groundcovers. Repeat a species in groups (3, 5, 7)
   rather than scattering single plants.
-- **Do not claim a plant suits a site.** Exposure, soil and hardiness are not recorded
-  yet: tell the user to check them.
+- **Do not claim a plant suits a site.** Hardiness is not recorded. Exposure and
+  soil are given for part of the species only (`habitat`): the wild habitat in Europe, i.e.
+  what the species tolerates. Tell the user to check them.
 - **Say the botanical status when it matters.** "knowledge" means made from model
   knowledge, not botanically validated; "partial" means partly researched.
 - **Pass the credit on.** The free GLB is CC BY 4.0: keep its `credit` line with the

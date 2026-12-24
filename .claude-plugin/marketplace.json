@@ -6,7 +6,7 @@
       "name": "plantmorph",
       "source": "./",
       "description": "Real plant species in 3D at their real size: the PlantMorph MCP server and the skill that teaches an agent to place plants (scale, spacing, strata, botanical status).",
-      "version": "0.3.1"
+      "version": "0.3.2"
     }
   ]
 }

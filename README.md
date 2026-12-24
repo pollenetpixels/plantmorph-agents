@@ -18,8 +18,8 @@ compose a whole garden you open and edit in PlantMorph.
 - *"Make a palette of ten perennials and grasses for a border, with one link for my client."*
 - *"Compose a 10 × 6 m garden with a terrace, a lawn and a curved mixed border."*
 
-Search uses botanical and French names (*Lavandula*, « lavande »). English common names
-are not indexed yet: the assistant should look up the botanical name first.
+Search takes botanical, English and French names (*Lavandula*, "lavender", « lavande »). A
+common name can cover several species: the botanical name is the one to check.
 
 ## Install
 
@@ -63,7 +63,7 @@ can create the plugin; Enterprise and Edu admins can also let chosen members do 
 
 | Tool | What it does |
 | --- | --- |
-| `search_species` | Find species by botanical or French name, family or synonym; filter by type, flowering month, max height or width, pack |
+| `search_species` | Find species by botanical, English or French name, family or synonym; filter by type, flowering month, max height or width, pack |
 | `get_species` | The full sheet: sizes, flowering, botanical status, page, studio link, licence |
 | `get_model` | The fixed URL of the free Éco GLB, with its real size, frame and credit line |
 | `create_palette` | One link to a selection: a card per plant, a client presentation to print, the bed designer preloaded, the free Éco GLBs as one ZIP |

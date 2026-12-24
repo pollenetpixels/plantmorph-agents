@@ -29,8 +29,10 @@ yet).
 For a whole planting scheme, read `https://plantmorph.com/prompt.txt` once: the rules
 and every species on one line each (size, flowering, status, GLB).
 
-Search by botanical or French name. English common names are not indexed: turn
-"lavender" into *Lavandula* before you conclude that a species is missing.
+The MCP search takes botanical, English and French names. A common name can cover several
+species, so check the botanical name before you choose. The CLI does not know English names
+yet: give it the botanical or French one. If a common name finds nothing, try the botanical
+name once before you conclude that a species is missing.
 
 ## Compose a garden: `compose_project`
 

@@ -3,7 +3,7 @@
   "name": "io.github.pollenetpixels/plantmorph",
   "title": "PlantMorph",
   "description": "Real plant species in 3D at real scale for landscape design: free GLB models and planting plans.",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "websiteUrl": "https://plantmorph.com",
   "icons": [{ "src": "https://plantmorph.com/brand/plantmorph-mark.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }],
   "repository": { "url": "https://github.com/pollenetpixels/plantmorph-agents", "source": "github" },

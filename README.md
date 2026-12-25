@@ -1,5 +1,7 @@
 # PlantMorph for AI agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pollenetpixels-plantmorph-agents-e34bf7f5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pollenetpixels-plantmorph-agents-e34bf7f5)
+
 More than 500 real plant species in 3D at their real size, for landscape design. Connect
 [PlantMorph](https://plantmorph.com) to your assistant and ask it for plants by name:
 *"add three Hydrangea paniculata to the south bed"*. It finds the species,

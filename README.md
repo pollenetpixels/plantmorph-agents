@@ -1,6 +1,6 @@
 # PlantMorph for AI agents
 
-More than 500 real plant species in 3D at their real size, for landscape design. Connect
+More than 850 real plant species in 3D at their real size, for landscape design. Connect
 [PlantMorph](https://plantmorph.com) to your assistant and ask it for plants by name:
 *"add three Hydrangea paniculata to the south bed"*. It finds the species,
 gives you the free GLB at real scale (SketchUp, Blender, Twinmotion, three.js) and never
@@ -96,14 +96,30 @@ its link, name and note included: anyone who has the link can read them.
   [studio](https://plantmorph.com/studio) shows them all on screen for free.
 - Hardiness is **not recorded**. Exposure and soil are given for part of the species only: the
   wild habitat in Europe, i.e. what the species tolerates, not a garden requirement. Some models are made from model
-  knowledge and are **not botanically validated**; every answer says so.
+  knowledge and are **not botanically validated**: `search_species`, `get_species`, `get_pack` and
+  `create_palette` give the status.
 
 ## Licence
 
 This repository (skill, plugin, configuration) is MIT. The plant models have their own
-terms: the free Éco GLB is CC BY 4.0, or the PlantMorph licence (no credit, no
-redistribution); the one extra ban under the PlantMorph licence is building or training
-a commercial 3D model generator. See [plantmorph.com/conditions-beta](https://plantmorph.com/conditions-beta).
+terms, the [PlantMorph licence](https://plantmorph.com/conditions-beta) (in French, with an
+[English summary](https://plantmorph.com/conditions-beta#licence-en)):
+
+- **Free** in your personal and commercial projects, as many as you like: plans, images, videos,
+  games, apps, work for clients. You may modify the models and hand over a project that contains them.
+- **Not allowed**: selling, sharing or re-hosting the model files themselves, collecting them in
+  bulk, or using them to build or train a commercial 3D model generator.
+- Please credit PlantMorph when you publish (a request, not a condition): `get_species` and `get_model`
+  return the line to copy.
+- A site or an app that shows a scene may host the models of that scene, without offering them for
+  download. Keep the files out of public repositories.
+- A tool whose users pick plants loads each file from plantmorph.com, at its `model_url`, names itself in the
+  `User-Agent` header and says the plants come from PlantMorph. A site or tool mainly meant to offer 3D
+  models for download, ours alone or among others, needs a written agreement; an extension or a garden
+  tool that places plants in its user's scene does not.
+
+Éco files obtained from 13 December 2026 until this licence took over on 26 December 2026 were also offered
+under CC BY 4.0 and keep that licence, with its required credit line. The licence is written inside each file.
 
 Missing a species? [Open an issue](https://github.com/pollenetpixels/plantmorph-catalog/issues/new).
 Made by [Pollen & Pixels](https://pollenetpixels.com).

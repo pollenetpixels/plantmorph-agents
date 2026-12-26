@@ -8,7 +8,7 @@ description: Find real plant species modelled in 3D at their real size and put t
 PlantMorph (https://plantmorph.com) is a library of real plant species for landscape
 design, each modelled in 3D from its own botanical sheet (habit, leaves, flowers, fruit,
 seasons) at its real size, with its botanical name. The Éco model of every species is
-free: a GLB with a fixed URL, no account, under CC BY 4.0. Other seasons, ages, habits,
+free for personal and commercial projects: a GLB with a fixed URL, no account. Other seasons, ages, habits,
 the 2D plan and the Standard and Détail qualities are PlantMorph Pro (coming soon, not on sale
 yet).
 
@@ -79,8 +79,16 @@ The CLI and the plain files have no palette tool: give the list with each plant'
   what the species tolerates. Tell the user to check them.
 - **Say the botanical status when it matters.** "knowledge" means made from model
   knowledge, not botanically validated; "partial" means partly researched.
-- **Pass the credit on.** The free GLB is CC BY 4.0: keep its `credit` line with the
-  file or in the project notes ("<Species> by PlantMorph (<page>), CC BY 4.0").
+- **Pass the licence and the credit on.** The free GLB is for the user's projects, handed over to a
+  client included; the file itself is not to be sold, shared or put online elsewhere, public
+  repositories included. A site or an app that shows a scene may host the models of that scene,
+  without offering them for download. Keep the `credit` line in the project notes ("<Species> by
+  PlantMorph (<page>)"): PlantMorph asks for it when work is published; it is a request, not a condition.
+- **Take the plants the project needs**: collecting the catalogue in bulk is not allowed. A tool whose
+  users pick plants loads each file from its `model_url`, names itself in the `User-Agent` header and
+  says the plants come from PlantMorph. A site or tool mainly meant to offer 3D models for download, ours
+  alone or among others, needs a written agreement; an extension or a garden tool that places plants in
+  its user's scene does not.
 
 ## Using a model
 
@@ -104,7 +112,8 @@ season, age and habit on screen for free.
 
 ## Licence in one line
 
-Free Éco GLB: CC BY 4.0 (or the PlantMorph licence, no credit needed but no
-redistribution). Use it in any project, commercial included. Under the PlantMorph
-licence the one extra ban is building or training a commercial 3D model generator.
-Full terms: https://plantmorph.com/conditions-beta
+PlantMorph licence: use and modify the free Éco GLB in any project, commercial included, hand the
+project over to a client, host the models of a scene your site or app shows; do not sell, share or
+re-host the file itself, collect the models in bulk, nor build or train a commercial 3D model
+generator with them.
+Full terms: https://plantmorph.com/conditions-beta (English summary: #licence-en)

@@ -108,7 +108,7 @@ terms, the [PlantMorph licence](https://plantmorph.com/conditions-beta) (in Fren
 - **Free** in your personal and commercial projects, as many as you like: plans, images, videos,
   games, apps, work for clients. You may modify the models and hand over a project that contains them.
 - **Not allowed**: selling, sharing or re-hosting the model files themselves, collecting them in
-  bulk, or using them to build or train a commercial 3D model generator.
+  bulk, or using them to create or train a 3D model generator.
 - Please credit PlantMorph when you publish (a request, not a condition): `get_species` and `get_model`
   return the line to copy.
 - A site or an app that shows a scene may host the models of that scene, without offering them for

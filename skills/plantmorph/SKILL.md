@@ -113,6 +113,6 @@ season, age and habit on screen for free.
 
 PlantMorph licence: use and modify the free Éco GLB in any project, commercial included, hand the
 project over to a client, host the models of a scene your site or app shows; do not sell, share or
-re-host the file itself, collect the models in bulk, nor build or train a commercial 3D model
-generator with them.
+re-host the file itself, collect the models in bulk, nor use them to create or train a 3D model
+generator.
 Full terms: https://plantmorph.com/conditions-beta (English summary: #licence-en)

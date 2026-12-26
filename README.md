@@ -115,8 +115,7 @@ terms, the [PlantMorph licence](https://plantmorph.com/conditions-beta) (in Fren
   download. Keep the files out of public repositories.
 - A tool whose users pick plants loads each file from plantmorph.com, at its `model_url`, names itself in the
   `User-Agent` header and says the plants come from PlantMorph. A site or tool mainly meant to offer 3D
-  models for download, ours alone or among others, needs a written agreement; an extension or a garden
-  tool that places plants in its user's scene does not.
+  models for download, ours alone or among others, needs a written agreement.
 
 Éco files obtained from 13 December 2026 until this licence took over on 26 December 2026 were also offered
 under CC BY 4.0 and keep that licence, with its required credit line. The licence is written inside each file.

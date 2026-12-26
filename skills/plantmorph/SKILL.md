@@ -87,8 +87,7 @@ The CLI and the plain files have no palette tool: give the list with each plant'
 - **Take the plants the project needs**: collecting the catalogue in bulk is not allowed. A tool whose
   users pick plants loads each file from its `model_url`, names itself in the `User-Agent` header and
   says the plants come from PlantMorph. A site or tool mainly meant to offer 3D models for download, ours
-  alone or among others, needs a written agreement; an extension or a garden tool that places plants in
-  its user's scene does not.
+  alone or among others, needs a written agreement.
 
 ## Using a model
 

@@ -117,8 +117,8 @@ terms, the [PlantMorph licence](https://plantmorph.com/conditions-beta) (in Fren
   `User-Agent` header and says the plants come from PlantMorph. A site or tool mainly meant to offer 3D
   models for download, ours alone or among others, needs a written agreement.
 
-Éco files obtained from 13 December 2026 until this licence took over on 26 December 2026 were also offered
-under CC BY 4.0 and keep that licence, with its required credit line. The licence is written inside each file.
+Éco files obtained from 13 December 2026 until this licence took over on 26 December 2026 were also offered under CC BY 4.0
+and keep that licence, with its required credit line. The licence is written inside each file.
 
 Missing a species? [Open an issue](https://github.com/pollenetpixels/plantmorph-catalog/issues/new).
 Made by [Pollen & Pixels](https://pollenetpixels.com).

@@ -1,6 +1,6 @@
 # PlantMorph for AI agents
 
-More than 850 real plant species in 3D at their real size, for landscape design. Connect
+More than 890 real plant species in 3D at their real size, for landscape design. Connect
 [PlantMorph](https://plantmorph.com) to your assistant and ask it for plants by name:
 *"add three Hydrangea paniculata to the south bed"*. It finds the species,
 gives you the free GLB at real scale (SketchUp, Blender, Twinmotion, three.js) and never

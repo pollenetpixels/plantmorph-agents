@@ -1,6 +1,6 @@
 # PlantMorph for AI agents
 
-More than 890 real plant species in 3D at their real size, for landscape design. Connect
+More than 860 real plant species in 3D at their real size, for landscape design. Connect
 [PlantMorph](https://plantmorph.com) to your assistant and ask it for plants by name:
 *"add three Hydrangea paniculata to the south bed"*. It finds the species,
 gives you the free GLB at real scale (SketchUp, Blender, Twinmotion, three.js) and never
@@ -88,8 +88,9 @@ its link, name and note included: anyone who has the link can read them.
 ## What to expect
 
 - Models are in **metres, y up, origin at the collar**, standing on y = 0. Never scale them.
-- **SketchUp imports GLB natively** (File › Import). Blender, Twinmotion, Enscape,
-  Unreal, Unity, Godot and three.js read it too.
+- **SketchUp 2024** (Pro and Studio plans) imports the GLB with File › Import; for earlier
+  desktop versions, use the free [PlantMorph extension](https://plantmorph.com/sketchup/plantmorph.rbz).
+  Blender, Twinmotion, Enscape, Unreal, Unity, Godot and three.js read it too.
 - The free model is the **Éco** quality at the stage and season of the species' sheet.
   Other seasons, ages, habits, the 2D plan and the Standard and Détail qualities are
   [PlantMorph Pro](https://plantmorph.com/offres) (coming soon, not on sale yet); the

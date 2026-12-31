@@ -91,7 +91,8 @@ The CLI and the plain files have no palette tool: give the list with each plant'
 
 ## Using a model
 
-- **SketchUp:** File > Import, pick the `.glb` (SketchUp reads GLB natively). It comes
+- **SketchUp:** 2024 (Pro, Studio): File > Import, pick the `.glb`; earlier desktop versions need the
+  free extension https://plantmorph.com/sketchup/plantmorph.rbz. It comes
   in at real size; place it, do not scale it.
 - **Blender / Twinmotion / Enscape / Unreal / Unity / Godot:** import the GLB as is.
 - **three.js:**
